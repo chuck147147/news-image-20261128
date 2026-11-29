@@ -1,17 +1,106 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><title>The Daily Ledger — 28 November 2026</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1024, initial-scale=1">
+<title>The Daily Ledger — 28 November 2026</title>
 <style>
-*{box-sizing:border-box}html,body{margin:0;width:1024px;height:1024px;overflow:hidden}body{background:#f4eddb;color:#201f1b;font-family:Georgia,'Times New Roman',serif}.page{padding:20px 30px 16px;height:1024px}header{text-align:center;border-top:5px solid #201f1b}.mast{font-size:48px;line-height:1.05;font-weight:900;letter-spacing:6px;margin:6px 0}.meta{display:flex;justify-content:space-between;font:700 12px Arial;letter-spacing:2px;border-top:1px solid;border-bottom:1px solid;padding:5px 0}.date{font-family:Impact,'Arial Narrow',sans-serif;font-weight:900;font-size:65px;letter-spacing:-2.6px;line-height:1.03;margin:9px -8px 10px;white-space:nowrap}.rule{height:7px;border-top:3px solid;border-bottom:1px solid}.columns{display:grid;grid-template-columns:594px 350px;gap:20px;margin-top:12px}.kicker{font:800 12px Arial;letter-spacing:2px;color:#8b2e25;margin:0 0 5px}h1{font-size:41px;letter-spacing:-1.2px;line-height:.97;margin:0 0 9px}h2{font-size:25px;line-height:1;margin:0 0 5px}p{margin:0;font:16px/1.18 Arial}.leadpic{width:594px;height:226px;display:block}.caption{background:#24251f;color:#f4eddb;padding:7px 10px;font:700 14px Arial}.intro{margin:8px 0 10px;font:17px/1.19 Georgia}.intro:first-letter{float:left;font:bold 51px/.8 Georgia;margin:3px 6px 0 0;color:#8b2e25}.minirow{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:3px solid;padding-top:10px}.minirow article+article{border-left:1px solid #83765c;padding-left:16px}.minirow svg{width:100%;height:66px;margin-bottom:5px}aside{border-left:1px solid #83765c;padding-left:17px}.school{width:332px;height:110px;display:block;margin:7px 0}.fact{color:#8b2e25;font-weight:bold}.brief{border-top:1px solid #83765c;margin-top:10px;padding-top:8px}.brief h2{font-size:24px}.brief p{font-size:16px}.bottom{display:grid;grid-template-columns:repeat(4,1fr);border-top:4px solid;margin-top:13px;padding-top:10px;gap:17px}.bottom article+article{border-left:1px solid #83765c;padding-left:14px}.bottom h2{font-size:24px}.bottom p{font-size:15px;line-height:1.15}.num{font:900 33px Arial;color:#8b2e25;margin-bottom:5px}.ticker{margin-top:13px;background:#8b2e25;color:#fff5dc;padding:8px 11px;font:700 15px Arial;display:flex;justify-content:space-between}.foot{display:flex;justify-content:space-between;font:10px Arial;letter-spacing:1px;margin-top:7px}
+@font-face{font-family:'Anton';src:url('assets/fonts/anton.woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Playfair Display';src:url('assets/fonts/playfair-400.woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Playfair Display';src:url('assets/fonts/playfair-600.woff2');font-weight:600;font-display:block}
+@font-face{font-family:'Playfair Display';src:url('assets/fonts/playfair-italic.woff2');font-style:italic;font-weight:400;font-display:block}
+@font-face{font-family:'UnifrakturMaguntia';src:url('assets/fonts/unifraktur.woff2');font-weight:400;font-display:block}
+:root{--paper:#f6efdd;--ink:#1d1a14;--crimson:#8e2321;--gold:#b98a2f;--teal:#1f5f6e}
+*{box-sizing:border-box}
+html,body{width:1024px;height:1024px;margin:0;overflow:hidden}
+body{background:var(--paper);color:var(--ink);font-family:'Playfair Display',serif}
+.page{width:1024px;height:1024px;padding:6px 26px;display:grid;grid-template-rows:88px 22px 182px 26px 250px 30px 252px 140px 22px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase}
+.masthead{font-family:'UnifrakturMaguntia',serif;font-size:96px;line-height:.87;text-align:center;letter-spacing:-2px;border-bottom:4px solid var(--crimson)}
+.meta{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:2px;text-align:center;font:400 12px/17px 'Anton',sans-serif;letter-spacing:1.2px}
+.hero{width:100%;height:100%;border:2px solid var(--ink);object-fit:cover;object-position:62% 38%;display:block}
+.lead-kicker{background:linear-gradient(90deg,var(--crimson),var(--gold));color:white;text-align:center;font:400 13px/26px 'Anton',sans-serif;letter-spacing:2.2px}
+h1{line-height:.96;letter-spacing:0;text-align:center;padding:0}
+/* Preserve full-width Anton sizes while fitting their three line boxes into 250px. */
+h1 span{display:block;white-space:nowrap;height:calc(1em * 25 / 36);transform:scaleY(.72337963);transform-origin:center top}
+h1 span:nth-child(1){font-size:102px}
+h1 span:nth-child(2){font-size:125px}
+h1 span:nth-child(3){font-size:133px}
+.deck{font-size:15px;line-height:20px;font-style:italic;text-align:center;padding-top:5px;border-bottom:1px solid var(--ink)}
+.columns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;padding:4px 0}
+.columns article{min-width:0;min-height:0;display:flex;flex-direction:column;height:100%}
+.columns article>*,.panel>*{flex-shrink:0}
+.left,.middle,.panel{border-top:6px solid var(--ink);padding-top:8px}
+.kicker{font:400 11px/15px 'Anton',sans-serif;letter-spacing:1.1px;color:var(--crimson);margin-bottom:5px}
+.columns h2{font-size:26px;line-height:1.08;letter-spacing:0;margin-bottom:7px}
+.columns p{font-size:13.5px;line-height:1.5}
+.columns .fact{font-weight:600;margin-top:auto;padding-top:5px;padding-bottom:9px;border-top:1px solid var(--ink)}
+.middle .story:first-letter{float:left;color:var(--crimson);font-size:56px;line-height:.8;padding:4px 5px 0 0}
+.middle .pull{font-style:italic;text-align:center;border-top:1px solid #8f8267;border-bottom:1px solid #8f8267;margin-top:auto;padding:8px 0}
+.panel{height:100%;display:flex;flex-direction:column;background:#ecdfba;padding-left:10px;padding-right:10px;padding-bottom:0}
+.panel-copy{display:flow-root}
+.chess{float:right;display:block;width:100px;height:60px;object-fit:cover;object-position:center;margin:0 0 4px 8px;mix-blend-mode:multiply}
+.briefs{border-top:3px solid var(--ink);padding-top:3px}
+.brief-header{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:3px}
+.brief-header h2{font-size:16.5px;line-height:20px;letter-spacing:1px}
+.credit{font-size:9px;line-height:12px}
+.brief-grid{display:grid;grid-template-columns:repeat(3,1fr);column-gap:18px;row-gap:1px}
+.brief-grid article{border-top:1px solid #b5a88b;padding-top:3px}
+.brief-grid h3{font-size:12px;line-height:12px;letter-spacing:.3px}
+.brief-grid p{font-size:9px;line-height:10px}
+footer{border-top:1px solid var(--ink);display:flex;align-items:center;justify-content:center;gap:16px;font:400 12px/20px 'Anton',sans-serif;letter-spacing:2px}
+.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.dot:nth-of-type(2){background:var(--crimson)}
+.dot:nth-of-type(3){background:var(--teal)}
 </style>
-<div class="page"><header><div class="mast">THE DAILY LEDGER</div><div class="meta"><span>THE WORLD IN ONE PAGE</span><span>WAR · DEMOCRACY · ECONOMY</span><span>WEEKEND EDITION</span></div><div class="date">SATURDAY 28 NOVEMBER 2026</div><div class="rule"></div></header>
-<div class="columns"><main><div class="kicker">01 / UKRAINE & RUSSIA</div><h1>Russia claims record<br>night of drone defence</h1>
-<svg class="leadpic" viewBox="0 0 594 226" xmlns="http://www.w3.org/2000/svg" aria-label="Original drawing of drones, searchlights and air defence over a night skyline"><defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="#c5a45b" stroke-width=".6"/></pattern><g id="drone"><path d="M-30 0L-6 -4L0 -15L6 -4L30 0L30 4L5 3L3 13H-3L-5 3L-30 4Z" fill="#e2c177" stroke="#151b1c" stroke-width="2"/></g></defs><path fill="#1c292b" d="M0 0H594V226H0Z"/><path fill="url(#hatch)" opacity=".18" d="M0 0H594V226H0Z"/><circle cx="489" cy="42" r="25" fill="#d0af66"/><path fill="#e5d394" opacity=".2" d="M113 211L192 12L293 0ZM413 215L321 0L241 0ZM479 213L544 0L594 6Z"/><g stroke="#ddbd75" stroke-width="1" opacity=".7"><path d="M113 211L192 12M413 215L241 0M479 213L594 6"/></g><use href="#drone" transform="translate(181 50) rotate(-17) scale(1.25)"/><use href="#drone" transform="translate(372 91) rotate(12) scale(.75)"/><use href="#drone" transform="translate(78 100) rotate(-17) scale(.55)"/><use href="#drone" transform="translate(540 98) rotate(10) scale(.5)"/><g stroke="#c85937" stroke-width="2.5"><path d="M234 190L269 145M277 135L292 115M299 106L309 93M460 181L438 148M431 138L419 120M410 107L402 95"/></g><g fill="#111a1b" stroke="#b8995c" stroke-width="1"><path d="M0 226V179H23V163H51V186H68V149H106V177H129V159H151V138H166V118H173V138H190V180H218V166H248V192H275V156H311V181H340V163H362V146H393V187H417V167H448V180H469V139H506V162H529V181H552V151H578V173H594V226Z"/></g><g fill="#b8995c"><path d="M77 160h5v7h-5zm13 0h5v7h-5zm65-8h5v7h-5zm18 0h5v7h-5zm110 17h6v8h-6zm15 0h6v8h-6zm77-10h5v7h-5zm102-8h5v7h-5zm15 0h5v7h-5z"/></g><path d="M0 215H594" stroke="#b8995c"/><text x="14" y="24" fill="#e4c47d" font-family="Arial" font-size="12" letter-spacing="3">A SKY AT WAR</text></svg>
-<div class="caption">1,246 drones downed, Russia says • Claim unverified</div><p class="intro">Moscow says 400+ were headed for the capital. Ukraine says Russia sent 162 drones; 141 were downed or suppressed. Kyiv proposes a Black Sea ceasefire for food exports; Moscow has yet to reply.</p>
-<div class="minirow"><article><div class="kicker">TAIWAN / BALLOTS & PRESSURE</div><svg viewBox="0 0 260 66"><path d="M0 59H260" stroke="#201f1b"/><path d="M33 27H121V60H33Z" fill="#b38e45" stroke="#201f1b" stroke-width="2"/><path d="M48 30H105" stroke="#201f1b" stroke-width="4"/><path d="M56 1L99 8L91 36L48 28Z" fill="#f4eddb" stroke="#201f1b" stroke-width="2"/><path d="M62 17L71 25L87 11" fill="none" stroke="#8b2e25" stroke-width="4"/><path d="M205 0L216 9L211 28L200 45L188 63L180 54L183 34L194 12Z" fill="#8b2e25"/><path d="M151 15L171 11M224 40L248 37" stroke="#201f1b" stroke-width="2"/></svg><h2>KMT wins Taipei</h2><p>Local votes in 22 cities & counties; nuclear-policy referendum. China sends 33 warplanes, 8 warships.</p></article><article><div class="kicker">AUSTRALIA / VICTORIA</div><svg viewBox="0 0 260 66"><path d="M17 59H245M31 53V26M49 53V26M67 53V26M85 53V26M103 53V26M121 53V26M21 23L76 2L132 23Z" fill="none" stroke="#201f1b" stroke-width="4"/><path d="M149 57V43H169V57M179 57V27H199V57M209 57V5H229V57" fill="#8b2e25"/><path d="M143 63H241" stroke="#201f1b"/></svg><h2>Conservative<br>landslide</h2><p>Victoria’s state election ends 12 years of Labor government.</p></article></div>
-</main><aside><div class="kicker">02 / AFGHANISTAN</div><h2>Kunar school blast:<br>seven students killed</h2><svg class="school" viewBox="0 0 332 110"><defs><pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#b38e45" stroke-width=".6"/></pattern></defs><path fill="#dfd0ab" d="M0 0H332V110H0Z"/><path fill="url(#lines)" d="M0 0H332V110H0Z"/><path d="M0 67L34 21L70 63L115 10L165 69L210 27L262 74L307 33L332 62" fill="none" stroke="#b19c70" stroke-width="2"/><path d="M22 101V57L106 25L192 57V101Z" fill="#f4eddb" stroke="#201f1b" stroke-width="3"/><path d="M13 59L106 20L202 59M106 20V8" stroke="#201f1b" stroke-width="3" fill="none"/><path d="M106 8h27v12h-27" fill="#8b2e25"/><path d="M43 65h22v20H43zm100 0h22v20h-22zM91 69h30v32H91z" fill="#201f1b"/><path d="M226 99V71H291V99M219 71L259 52L299 71" fill="#8b2e25" stroke="#201f1b" stroke-width="2"/><path d="M256 49L239 31M271 43L277 17M288 53L309 38" stroke="#8b2e25" stroke-width="3"/><path d="M10 103H320" stroke="#201f1b" stroke-width="3"/></svg><p>Mining explosives stored beside an Asadabad school explode. Up to <b>99 injured</b>; officials cite apparent negligence.</p>
-<article class="brief"><div class="kicker">GAZA / MEDICAL WORKERS</div><h2>Two MSF staff killed</h2><p>MSF says an Israeli strike hit outside a Gaza City clinic Friday; its Gaza staff toll reaches 17.</p></article>
-<article class="brief"><div class="kicker">SAUDI ARABIA / AIR DEFENCE</div><h2>Riyadh missile intercepted</h2><p>Saudi Arabia says it destroyed a Houthi cruise missile aimed at the capital.</p></article>
-<article class="brief"><div class="kicker">MYANMAR / MAGWAY</div><h2>School airstrike kills 30+</h2><p>Children among the dead in a military strike, opposition sources say.</p></article>
-<article class="brief"><div class="kicker">ISRAEL / UNITY OFFER</div><h2>Eisenkot first as PM?</h2><p>Netanyahu offers rival the first turn leading a unity government.</p></article></aside></div>
-<div class="bottom"><article><div class="kicker">SPAIN</div><h2>Sunday election</h2><p>Final polls put the People’s Party ahead of Sánchez’s Socialists.</p></article><article><div class="kicker">US / BLACK FRIDAY</div><div class="num">$13.1bn</div><p>Record online spending, up 11%, Adobe Analytics says.</p></article><article><div class="kicker">GERMANY</div><div class="num">€556bn</div><p>2027 budget passes; €210.4bn in new borrowing.</p></article><article><div class="kicker">KENYA</div><h2>Cult leader guilty</h2><p>Paul Mackenzie convicted of manslaughter of 123 followers.</p></article></div>
-<div class="ticker"><span>CRYPTO / WORLD LIBERTY FINANCIAL</span><span>Trump family-backed token loses ≈50% overnight</span></div><div class="foot"><span>SOURCES: REUTERS · AP · MSF · THE HINDU · FRANCE 24 · ADOBE</span><span>28 NOVEMBER 2026 / ORIGINAL ILLUSTRATIONS</span></div></div></html>
+</head>
+<body>
+<main class="page">
+<div class="masthead">The Daily Ledger</div>
+<div class="meta">SATURDAY, NOVEMBER 28, 2026 • WEEKEND EDITION • THE WORLD IN ONE PAGE</div>
+<img class="hero" src="assets/media-generation-news-20261128-hero-v2-0-59ca5a7d-ecd1-4224-8ef9-0c0b93737fd3.webp" alt="Courthouse engraving">
+<div class="lead-kicker">ISRAEL — UNITY GOVERNMENT OFFER</div>
+<h1><span>NETANYAHU OFFERS RIVAL</span><span>FIRST TURN AS PM IN</span><span>UNITY GOVERNMENT</span></h1>
+<p class="deck">Netanyahu offers Gadi Eisenkot first turn as prime minister in a unity government.</p>
+<section class="columns" aria-label="World news">
+<article class="left">
+<div class="kicker">UKRAINE &amp; RUSSIA</div>
+<h2>RUSSIA CLAIMS RECORD NIGHT OF DRONE DEFENCE</h2>
+<p>Moscow says 400+ were headed for the capital. Ukraine says Russia sent 162 drones; 141 were downed or suppressed. Kyiv proposes a Black Sea ceasefire for food exports; Moscow has yet to reply.</p>
+<p class="fact">1,246 drones downed, Russia says — claim unverified.</p>
+</article>
+<article class="middle">
+<div class="kicker">AFGHANISTAN / KUNAR</div>
+<h2>SCHOOL BLAST KILLS SEVEN STUDENTS</h2>
+<p class="story">Mining explosives stored beside a middle school in Asadabad explode, killing seven students. Officials cite apparent negligence.</p>
+<p class="pull">Up to 99 people injured in the blast.</p>
+</article>
+<article class="right-wrap"><div class="panel">
+<div class="panel-copy">
+<img class="chess" src="assets/chess.jpg" alt="Chess spot illustration">
+<div class="kicker">TAIWAN / BALLOTS &amp; PRESSURE</div>
+<h2>KMT WINS TAIPEI</h2>
+<p>Local votes in 22 cities &amp; counties; a referendum on reversing the nuclear-free policy. China sends 33 warplanes and 8 warships around the island.</p>
+</div>
+<p class="fact">33 warplanes and 8 warships around the island.</p>
+</div></article>
+</section>
+<section class="briefs" aria-labelledby="brief-title">
+<div class="brief-header"><h2 id="brief-title">IN BRIEF</h2><p class="credit">Reporting: Reuters · AP · MSF · France 24 · The Hindu · Adobe Analytics</p></div>
+<div class="brief-grid">
+<article><h3>VICTORIA LANDSLIDE</h3><p>Conservative landslide ends 12 years of Labor government in Australia's Victoria state election.</p></article>
+<article><h3>TWO MSF STAFF KILLED</h3><p>MSF says an Israeli strike outside a Gaza City clinic killed two staff; its Gaza toll reaches 17.</p></article>
+<article><h3>RIYADH MISSILE INTERCEPTED</h3><p>Saudi Arabia says it destroyed a Houthi cruise missile aimed at the capital.</p></article>
+<article><h3>MYANMAR SCHOOL AIRSTRIKE</h3><p>Military strike on a school in Magway kills at least 30, children among them, opposition sources say.</p></article>
+<article><h3>SPAIN VOTES SUNDAY</h3><p>Final polls put the People's Party ahead of Sánchez's Socialists in the snap election.</p></article>
+<article><h3>BLACK FRIDAY RECORD</h3><p>US online spending hits a record $13.1bn, up 11%, Adobe Analytics says.</p></article>
+<article><h3>GERMANY'S €556BN BUDGET</h3><p>2027 budget passes with €210.4bn in new borrowing.</p></article>
+<article><h3>CULT LEADER GUILTY</h3><p>A Mombasa court convicts Paul Mackenzie of manslaughter of 123 followers.</p></article>
+<article><h3>TOKEN LOSES HALF</h3><p>Trump family-backed World Liberty Financial token loses around 50% overnight.</p></article>
+</div>
+</section>
+<footer>WORLD <span class="dot" aria-hidden="true"></span> WAR <span class="dot" aria-hidden="true"></span> DEMOCRACY <span class="dot" aria-hidden="true"></span> ECONOMY <span class="dot" aria-hidden="true"></span> WEEKEND EDITION</footer>
+</main>
+</body>
+</html>
